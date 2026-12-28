@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Local runtime data & uploads
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+
+# Local agent notes
+agent.md

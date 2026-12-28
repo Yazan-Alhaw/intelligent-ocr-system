@@ -1,0 +1,22 @@
+{
+  "name": "ocr-system-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "dev:api": "npm run dev -w @ocr-mvp/api",
+    "dev:web": "npm run dev -w @ocr-mvp/web",
+    "start:mcp": "npm run start -w @ocr-mvp/mcp-server"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

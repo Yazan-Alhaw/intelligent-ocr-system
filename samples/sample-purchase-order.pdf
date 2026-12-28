@@ -1,0 +1,85 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1847 >>
+stream
+0.118 0.161 0.231 rg
+0 712 612 80 re f
+1 1 1 rg
+BT /F2 20 Tf 1 0 0 1 44 752 Tm (PURCHASE ORDER) Tj ET
+0.796 0.835 0.882 rg
+BT /F1 11 Tf 1 0 0 1 44 732 Tm (Meridian Manufacturing Inc - Procurement Department) Tj ET
+0.576 0.773 0.992 rg
+BT /F2 12 Tf 1 0 0 1 450 752 Tm (PO-2026-8821) Tj ET
+0.945 0.961 0.976 rg
+44 550 524 136 re f
+0.145 0.388 0.922 rg
+44 550 4 136 re f
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 1 0 0 1 58 666 Tm (PO Number: PO-2026-8821) Tj ET
+BT /F1 11 Tf 1 0 0 1 58 646 Tm (Buyer: Meridian Manufacturing Inc) Tj ET
+BT /F1 11 Tf 1 0 0 1 58 626 Tm (Vendor: Global Hardware Supply Co) Tj ET
+BT /F1 11 Tf 1 0 0 1 58 606 Tm (Order Date: 2026-12-18) Tj ET
+BT /F1 11 Tf 1 0 0 1 58 586 Tm (Delivery Date: 2027-01-05) Tj ET
+BT /F1 11 Tf 1 0 0 1 58 566 Tm (Currency: USD) Tj ET
+0.118 0.161 0.231 rg
+44 494 524 26 re f
+1 1 1 rg
+BT /F2 10 Tf 1 0 0 1 54 503 Tm (| Description | Qty | Unit Price | Total |) Tj ET
+0.059 0.090 0.165 rg
+BT /F1 10 Tf 1 0 0 1 54 468 Tm (| Industrial Barcode Scanner Pro | 4 | $420.00 | $1,680.00 |) Tj ET
+0.796 0.835 0.882 RG
+0.75 w
+44 458 m 568 458 l S
+0.059 0.090 0.165 rg
+BT /F1 10 Tf 1 0 0 1 54 438 Tm (| Thermal Label Printer GX430 | 6 | $310.00 | $1,860.00 |) Tj ET
+0.796 0.835 0.882 RG
+0.75 w
+44 428 m 568 428 l S
+0.059 0.090 0.165 rg
+BT /F1 10 Tf 1 0 0 1 54 408 Tm (| Rugged Warehouse Tablet \(10-inch\) | 2 | $430.00 | $860.00 |) Tj ET
+0.796 0.835 0.882 RG
+0.75 w
+44 398 m 568 398 l S
+0.945 0.961 0.976 rg
+320 252 248 88 re f
+0.118 0.161 0.231 rg
+320 338 248 2 re f
+0.278 0.333 0.412 rg
+BT /F1 11 Tf 1 0 0 1 336 316 Tm (Subtotal: $4,400.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 336 296 Tm (Tax \(8%\): $352.00) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 12 Tf 1 0 0 1 336 268 Tm (Total: $4,752.00) Tj ET
+0.278 0.333 0.412 rg
+BT /F1 9 Tf 1 0 0 1 44 60 Tm (Authorized Purchase Order - Ship to Meridian Manufacturing Inc Dock B) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2300
+%%EOF
